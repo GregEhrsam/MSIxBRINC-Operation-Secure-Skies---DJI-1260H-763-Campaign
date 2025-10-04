@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSI & BRINC: Operation Secure Skies Campaign Plan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .flow-step {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .flow-step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 2rem;
+            height: 2px;
+            background-color: #ff6361;
+        }
+        .flow-step-vertical {
+            position: relative;
+            padding-left: 2.5rem;
+            padding-bottom: 2rem;
+        }
+        .flow-step-vertical:not(:last-child)::before {
+            content: '';
+            position: absolute;
+            left: 1.25rem;
+            top: 1.25rem;
+            bottom: -0.5rem;
+            width: 2px;
+            background-color: #ff6361;
+        }
+        .flow-step-vertical .step-circle {
+            position: absolute;
+            left: 0;
+            top: 0.25rem;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: white;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8">
+        
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#003f5c]">Operation Secure Skies</h1>
+            <p class="mt-2 text-lg md:text-xl text-[#58508d]">A Joint MSI & BRINC Campaign to Displace DJI Drones</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                <p class="text-sm font-medium text-[#bc5090] uppercase">Target Accounts</p>
+                <p class="text-5xl font-bold text-[#003f5c]">763</p>
+                <p class="text-gray-500">Agencies with DJI Drones</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                <p class="text-sm font-medium text-[#bc5090] uppercase">Catalyst Event</p>
+                <p class="text-3xl font-bold text-[#003f5c]">DJI 1260H Update</p>
+                <p class="text-gray-500">Sep 26 China Security Notice</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg p-6 text-center">
+                <p class="text-sm font-medium text-[#bc5090] uppercase">Primary Goal</p>
+                <p class="text-3xl font-bold text-[#003f5c]">Pipeline Generation</p>
+                <p class="text-gray-500">Create & Qualify Opportunities</p>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg p-8 mb-12">
+            <h2 class="text-2xl font-bold text-center text-[#003f5c] mb-8">Campaign Attack Flow</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="flow-step">
+                    <div class="bg-[#003f5c] text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mb-4">1</div>
+                    <h3 class="font-bold text-[#58508d]">Targeting</h3>
+                    <p class="text-sm">Cross-link 763 agencies with DJI & MCN. Load into SFDC campaign.</p>
+                </div>
+                <div class="flow-step">
+                    <div class="bg-[#58508d] text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mb-4">2</div>
+                    <h3 class="font-bold text-[#58508d]">Identification</h3>
+                    <p class="text-sm">Identify key Buying Influences (BIs) at each target agency.</p>
+                </div>
+                <div class="flow-step">
+                    <div class="bg-[#bc5090] text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mb-4">3</div>
+                    <h3 class="font-bold text-[#bc5090]">Engagement</h3>
+                    <p class="text-sm">Marketing & SDR teams begin multi-channel outreach.</p>
+                </div>
+                <div class="flow-step">
+                    <div class="bg-[#ff6361] text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mb-4">4</div>
+                    <h3 class="font-bold text-[#ff6361]">Qualification</h3>
+                    <p class="text-sm">SDRs send qualified leads to Butler/Redus sales team.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <h2 class="text-2xl font-bold text-[#003f5c] mb-6">Phase 3.1: Marketing Engagement Plan</h2>
+                <div class="space-y-6">
+                    <div class="flow-step-vertical">
+                        <div class="step-circle bg-[#bc5090]">A</div>
+                        <h3 class="font-bold text-lg text-[#58508d]">Email Campaign: "The Security Briefing"</h3>
+                        <p class="text-sm text-gray-600 mb-2">A three-part email nurture sequence sent to all identified Buying Influences.</p>
+                        <div class="text-left text-sm p-4 bg-gray-50 rounded-md border border-gray-200">
+                           <p><strong>Email 1 Subject:</strong> Is your agency's aerial data secure after the latest DJI update?</p>
+                           <p class="mt-1"><strong>Content:</strong> Highlights the risks of the Sep 26th update, cites NDAA concerns, and introduces the secure MSI/BRINC alternative. CTA: "Download DJI Risk Assessment Whitepaper".</p>
+                           <hr class="my-2">
+                           <p><strong>Email 2 Subject:</strong> Re: Your Drone Security</p>
+                            <p class="mt-1"><strong>Content:</strong> Customer testimonial or case study of an agency that switched. Focus on officer safety and operational benefits. CTA: "Watch 2-Min Demo Video".</p>
+                           <hr class="my-2">
+                           <p><strong>Email 3 Subject:</strong> A final thought on drone security at [Agency Name]</p>
+                            <p class="mt-1"><strong>Content:</strong> Direct invitation for a 15-minute, no-obligation security briefing with a specialist. CTA: "Book a Briefing".</p>
+                        </div>
+                    </div>
+                    <div class="flow-step-vertical">
+                        <div class="step-circle bg-[#bc5090]">B</div>
+                        <h3 class="font-bold text-lg text-[#58508d]">Direct Mailer</h3>
+                        <p class="text-sm text-gray-600">A high-impact physical mailer sent to Chiefs, Sheriffs, and City Managers at the top 100 target agencies.</p>
+                        <div class="text-left text-sm p-4 bg-gray-50 rounded-md border border-gray-200">
+                            <p><strong>Format:</strong> High-quality postcard or small folder.</p>
+                            <p class="mt-1"><strong>Headline:</strong> "DON'T LET YOUR DATA BECOME A FOREIGN ASSET."</p>
+                            <p class="mt-1"><strong>Content:</strong> Stark visuals comparing DJI (Made in China) vs. BRINC (Made in USA). Lists 3 key risks and 3 key benefits of switching. Includes a QR code that links to the briefing booking page.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <h2 class="text-2xl font-bold text-[#003f5c] mb-6">Phase 3.2: SDR Engagement Plan</h2>
+                 <div class="space-y-6">
+                    <div class="flow-step-vertical">
+                        <div class="step-circle bg-[#ff6361]">A</div>
+                        <h3 class="font-bold text-lg text-[#58508d]">SDR Call Cadence</h3>
+                        <p class="text-sm text-gray-600 mb-2">SDRs follow up on marketing engagement signals (email opens, clicks, web visits) and perform cold outreach.</p>
+                        <div class="text-left text-sm p-4 bg-gray-50 rounded-md border border-gray-200">
+                           <p><strong>Call 1 Opener:</strong> "Hi [Name], this is [SDR Name] from Motorola Solutions. I'm calling about the recent national security advisories concerning DJI drones, like the ones your agency uses. The reason for my call is to schedule a brief 15-minute security consultation. Do you have your calendar handy?"</p>
+                           <hr class="my-2">
+                           <p><strong>Key Discovery Questions:</strong></p>
+                           <ul class="list-disc list-inside mt-1">
+                               <li>How is your team currently feeling about the security of your DJI fleet post the Sep 26th update?</li>
+                               <li>Is NDAA compliance a priority for your technology procurement in the next 12 months?</li>
+                               <li>How are you integrating your current drone video feed into your command center operations?</li>
+                           </ul>
+                        </div>
+                    </div>
+                    <div class="flow-step-vertical">
+                        <div class="step-circle bg-[#ff6361]">B</div>
+                        <h3 class="font-bold text-lg text-[#58508d]">Voicemail & Follow-up Email</h3>
+                        <p class="text-sm text-gray-600">If no answer, leave a concise voicemail and send a direct follow-up email referencing the call attempt.</p>
+                        <div class="text-left text-sm p-4 bg-gray-50 rounded-md border border-gray-200">
+                           <p><strong>Voicemail Script:</strong> "Hi [Name], [SDR Name] with Motorola Solutions. My number is [Number]. I'm calling about the new federal guidelines on DJI drone security and what it means for [Agency Name]. I'll send a follow-up email. Thank you."</p>
+                           <hr class="my-2">
+                           <p><strong>Email Subject:</strong> Following up - Motorola Solutions</p>
+                           <p class="mt-1"><strong>Content:</strong> References the voicemail and reiterates the value prop with a direct link to the booking page for a security briefing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <h2 class="text-2xl font-bold text-center text-[#003f5c] mb-2">Target Agency Profile</h2>
+                <p class="text-center text-sm text-gray-500 mb-4">The 763 target agencies represent a diverse mix of departments, all with active DJI drone programs, making them vulnerable to recent security issues.</p>
+                <div class="chart-container">
+                    <canvas id="agencyProfileChart"></canvas>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <h2 class="text-2xl font-bold text-center text-[#003f5c] mb-2">Campaign KPIs & Goals</h2>
+                <p class="text-center text-sm text-gray-500 mb-4">Success will be measured by tracking lead progression through the funnel, with clear targets for each stage of the 90-day campaign.</p>
+                 <div class="chart-container">
+                    <canvas id="kpiChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-center text-[#003f5c] mb-8">Phase 4: Opportunity Management</h2>
+            <div class="flex flex-col md:flex-row items-stretch justify-center gap-4 text-center">
+                <div class="flex-1 bg-gray-50 rounded-lg p-6 border border-gray-200">
+                    <div class="bg-[#ff6361] text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold mx-auto mb-4">6</div>
+                    <h3 class="font-bold text-lg text-[#58508d]">SDR Handoff</h3>
+                    <p class="text-sm">Qualified lead sent to Butler/Redus Team for validation.</p>
+                </div>
+                
+                <div class="flex items-center justify-center text-2xl font-bold text-[#ff6361] p-4">➔</div>
+
+                <div class="flex-1 bg-gray-50 rounded-lg p-6 border-2 border-dashed border-[#ffa600]">
+                    <h3 class="font-bold text-lg text-[#58508d]">Sales Team Qualifies Opp?</h3>
+                    <div class="mt-4 flex flex-col md:flex-row gap-4">
+                        <div class="flex-1">
+                            <p class="font-bold text-green-600 mb-2">YES</p>
+                            <div class="text-2xl text-gray-400 mb-2">↓</div>
+                            <div class="bg-white rounded-lg shadow-md p-4">
+                                <p class="text-sm font-semibold text-[#bc5090]">Existing Opportunity?</p>
+                                <div class="mt-2 flex justify-around">
+                                    <div class="w-1/2 pr-2">
+                                        <p class="text-green-600 font-bold">YES (7A)</p>
+                                        <p class="text-xs mt-1">Update Forecast, Close Date, Value, & Next Steps.</p>
+                                    </div>
+                                    <div class="w-1/2 pl-2 border-l border-gray-300">
+                                        <p class="text-blue-600 font-bold">NO (7B)</p>
+                                        <p class="text-xs mt-1">Initiate Deal Registration Process.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex-1 md:border-l md:pl-4 mt-4 md:mt-0">
+                             <p class="font-bold text-red-600 mb-2">NO</p>
+                             <div class="text-2xl text-gray-400 mb-2">↓</div>
+                             <div class="bg-white rounded-lg shadow-md p-4">
+                                <p class="text-sm font-semibold text-[#bc5090]">Return to SDR</p>
+                                <p class="text-xs mt-1">SDR to re-engage or place back in marketing nurture sequence for further development.</p>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const processLongLabels = (labels) => {
+                return labels.map(label => {
+                    if (label.length > 16) {
+                        const words = label.split(' ');
+                        const newLabel = [];
+                        let line = '';
+                        words.forEach(word => {
+                            if ((line + word).length > 16) {
+                                newLabel.push(line.trim());
+                                line = '';
+                            }
+                            line += word + ' ';
+                        });
+                        newLabel.push(line.trim());
+                        return newLabel;
+                    }
+                    return label;
+                });
+            };
+            
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+            
+            const agencyProfileCtx = document.getElementById('agencyProfileChart').getContext('2d');
+            const agencyProfileData = {
+                labels: ['Large Metro Police Depts', 'County Sheriff Offices', 'State Agencies', 'Specialized Task Forces'],
+                datasets: [{
+                    label: 'Agency Types',
+                    data: [210, 350, 123, 80],
+                    backgroundColor: ['#003f5c', '#bc5090', '#ff6361', '#ffa600'],
+                    borderColor: '#ffffff',
+                    borderWidth: 2
+                }]
+            };
+            new Chart(agencyProfileCtx, {
+                type: 'doughnut',
+                data: agencyProfileData,
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: tooltipTitleCallback
+                            }
+                        }
+                    }
+                }
+            });
+
+            const kpiCtx = document.getElementById('kpiChart').getContext('2d');
+            const kpiData = {
+                labels: processLongLabels(['Marketing Qualified Leads', 'SDR Qualified Leads', 'New Opportunities Created', 'Deal Registrations']),
+                datasets: [{
+                    label: '90-Day Goal',
+                    data: [150, 75, 50, 35],
+                    backgroundColor: '#ff6361',
+                    borderColor: '#ff6361',
+                    borderWidth: 1
+                }]
+            };
+            new Chart(kpiCtx, {
+                type: 'bar',
+                data: kpiData,
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false,
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: tooltipTitleCallback
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
